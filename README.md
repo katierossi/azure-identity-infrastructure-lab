@@ -63,7 +63,7 @@ The Domain Controller hosts:
 
 The Windows 10 workstation is joined to the **rossi.local** domain and is used to verify authentication, Group Policy processing, and remote administration using RSAT.
 
-![Lab Architecture](diagrams/azure-diagram-1.drawio.png)
+![Lab Architecture](diagrams/azure-diagram-1.png)
 
 ## Implemented Features
 
