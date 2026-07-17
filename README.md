@@ -1,4 +1,4 @@
-# Azure Identity Infrastructure Home Lab
+# Azure Identity Infrastructure Lab
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Windows Server 2022](https://img.shields.io/badge/Windows_Server_2022-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-2F5597?style=flat-square)
@@ -64,7 +64,7 @@ The Domain Controller hosts:
 The Windows 10 workstation is joined to the **rossi.local** domain and is used to verify authentication, Group Policy processing, and remote administration using RSAT.
 
 ![Lab Architecture](diagrams/azure-diagram-1.png)
-
+<br>
 ## Implemented Features
 
 - Created an Azure Resource Group
