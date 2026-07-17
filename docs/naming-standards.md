@@ -48,7 +48,9 @@ Examples:
 
 Employees
 - IT
+
 Servers
+
 Workstations
 
 ## Active Directory Groups
