@@ -1,4 +1,4 @@
-# Azure Active Directory Home Lab
+# Azure Identity Infrastructure Home Lab
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Windows Server 2022](https://img.shields.io/badge/Windows_Server_2022-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-2F5597?style=flat-square)
